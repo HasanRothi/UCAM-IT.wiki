@@ -1,5 +1,104 @@
-> Get 
-1. /course 
-  * Get all courses.
-2. /course/:courseId
-  * Get individual course info 
+> Faculty (/faculty)
+##### Get
+```diff
+ / #Get All Faculty Info - userId , name , more (link to get individual info)
+```
+```diff
+ /:facultyId #Get All Faculty Info - userId , name , password , phone , mail
+```
+##### Post
+```diff
+ / # Add New Faculty - userId , name , password, phone, mail
+```
+##### Patch
+```diff
+ /:facultyId # update single Faculty info - userId , name , password, phone, mail
+```
+##### Delete
+```diff
+ /:facultyId # Remove single Faculty 
+```
+
+> Course (/course)
+##### Get
+```diff
+ /all # Get All course Info - Number Of course , Courses[id , CourseCode,CourseName,CourseCredit,Faculty,FacultyInfo(link to get that faculty) 
+```
+```diff
+ /:courseCode # Get single course Info -  _id , CourseCode , courseName , courseCredit , facultyId
+```
+```diff
+ /all/faculty/:facultyId # Get courses by faculty -  _id , CourseCode , courseName , courseCredit
+```
+##### Post
+```diff
+ / # add new course -  code , name , credit , faculty
+```
+##### Patch
+```diff
+ /:courseCode # update single course info - code , name , credit , faculty
+```
+##### Delete
+```diff
+ /remove/:courseCode # remove single course info
+```
+```diff
+ /remove/all # remove all course info
+```
+> Course Notice (/coursenotice)
+##### Get
+```diff
+ / # get All notice - Number of notice , NoticeTitle, NoticeDetails , CourseCode , Faculty , Date , more [course(link - Get that course info) , faculty(link - get faculty of that notice)]
+```
+```diff
+ /recent # get recent notice(5) - NoticeTitle, NoticeDetails , CourseCode , Faculty , Date , more [course(link - Get that course info) , faculty(link - get faculty of that notice)]
+```
+```diff
+ /:courseCode # all notice by course - Number of Notice ,  NoticeTitle, NoticeDetails , CourseCode , Faculty , Date
+```
+```diff
+ /:courseCode/:title # all single notice - noticeTitle, noticeDetails , courseCode , faculty , date
+```
+##### Post
+```diff
+ / # add new notice - NoticeTitle, NoticeDetails , CourseCode , Faculty "At the same time , notice will be send to students mail ,registar this course"
+```
+##### Patch
+```diff
+ /:noticeId # update notice info -  noticeTitle, noticeDetails , courseCode , faculty , date
+```
+##### Delete
+```diff
+ /:noticeId # remove a notice 
+```
+> Student (/student)
+##### Get
+```diff
+ / # Get All Student info -  Number Of Student , id , Name ,Phone , Mail , TotalCourse , CourseList
+```
+```diff
+ /:studentId # Get Single Student info - id , Name ,Phone , Mail,CourseList
+```
+##### Post
+```diff
+ / # Add new Student -  userId , name ,password,Phone , Mail.
+```
+```diff
+ /addcourse # Insert Course to Student - studentId(userId) ,courseList[]
+```
+##### Delete 
+```diff
+ /removecourse/:studentId # Remove Course from a Student - studentId(userId) ,course
+```
+```diff
+ /:studentId # Remove a Student
+```
+> Faculty Auth (/faculty/auth)
+##### Post
+```diff
+ /login # Log in a faculty - facultyId , facultyPassword - message , token
+```
+```diff
+ /logout # Log out a faculty 
+```
+
