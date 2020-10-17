@@ -1,1 +1,1 @@
-Node , Express , Vue , Nuxtjs , RestApi
+Node , Express , Vue , Nuxtjs , Vuetify , Mongodb ,RestApi
