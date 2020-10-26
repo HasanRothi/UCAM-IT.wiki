@@ -4,7 +4,7 @@
 
 > Database 
 1. Mongodb(Data storage)
-2. Redis ( Cache storage)
+2. local Storage (user info + loggedIN)
 
 > Frontend
 1. Vue (Framework)
