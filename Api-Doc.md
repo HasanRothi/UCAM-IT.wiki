@@ -1,3 +1,34 @@
+> Library (/library)
+###### 📚 bookid **( ex 5f962f6f258b8e0ee8b1c5a4 [_id])**
+##### Get
+```diff
+ / #Get All Book Info - name , author , edition(- by default) , total , available , students[] , 
+```
+##### Get
+```diff
+ /:bookid #Get single Book Info - name , author , edition(- by default) , total , available , students[] , 
+```
+##### Post
+```diff
+ / # Add New book - name , author , edition(- by default) , total
+```
+
+##### Patch
+```diff
+ /:bookid # update book info 
+```
+##### Patch
+```diff
+ /borrow/:bookid # borrow a book to a student - studentId(ex 16255008)
+```
+##### Patch
+```diff
+ /borrowreturn/:bookid # remove student from a book - studentId(ex 16255008) 
+```
+##### Delete
+```diff
+ /:bookid # remove a book 
+```
 > Faculty (/faculty)
 ##### Get
 ```diff
