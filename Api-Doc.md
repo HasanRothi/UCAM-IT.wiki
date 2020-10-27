@@ -2,15 +2,15 @@
 ###### 📚 bookid **( ex 5f962f6f258b8e0ee8b1c5a4 [_id])**
 ##### Get
 ```diff
- / #Get All Book Info - name , author , edition(- by default) , total , available , students[] , 
+ / #Get All Book Info - name , author , edition(- by default) , category,total , available , students[] , 
 ```
 ##### Get
 ```diff
- /:bookid #Get single Book Info - name , author , edition(- by default) , total , available , students[] , 
+ /:bookid #Get single Book Info - name , author , edition(- by default) , category , total , available , students[] , 
 ```
 ##### Post
 ```diff
- / # Add New book - name , author , edition(- by default) , total
+ / # Add New book - name , author , edition(- by default) ,category , total
 ```
 
 ##### Patch
