@@ -8,6 +8,10 @@
 ```diff
  /:bookid #Get single Book Info - name , author , edition(- by default) , category , total , available , students[] , 
 ```
+##### Get
+```diff
+ /category/:bookid # Book Info based on category- name , author , edition(- by default) , category , total , available , students[] , 
+```
 ##### Post
 ```diff
  / # Add New book - name , author , edition(- by default) ,category , total
