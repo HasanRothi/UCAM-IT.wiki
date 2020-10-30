@@ -39,15 +39,15 @@
  / #Get All Faculty Info - userId , name , more (link to get individual info)
 ```
 ```diff
- /:facultyId #Get All Faculty Info - userId , name , password , phone , mail
+ /:facultyId #Get All Faculty Info - userId , name , password , phone , mail ,dept
 ```
 ##### Post
 ```diff
- / # Add New Faculty - userId , name , password, phone, mail
+ / # Add New Faculty - userId , name , password, phone, mail ,dept
 ```
 ##### Patch
 ```diff
- /:facultyId # update single Faculty info - userId , name , password, phone, mail
+ /:facultyId # update single Faculty info - userId , name , password, phone, mail ,dept
 ```
 ##### Delete
 ```diff
@@ -109,14 +109,14 @@
 > Student (/student)
 ##### Get
 ```diff
- / # Get All Student info -  Number Of Student , id , Name ,Phone , Mail , TotalCourse , CourseList
+ / # Get All Student info -  Number Of Student , id , Name ,Dept ,Phone , Mail , TotalCourse , CourseList
 ```
 ```diff
- /:studentId # Get Single Student info - id , Name ,Phone , Mail,CourseList
+ /:studentId # Get Single Student info - id , Name , Dept , Phone , Mail,CourseList
 ```
 ##### Post
 ```diff
- / # Add new Student -  userId , name ,password,Phone , Mail.
+ / # Add new Student -  userId , name ,dept ,password,Phone , Mail.
 ```
 ```diff
  /addcourse # Insert Course to Student - studentId(userId) ,courseList[]
