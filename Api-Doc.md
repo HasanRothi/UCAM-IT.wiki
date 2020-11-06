@@ -1,3 +1,19 @@
+> Chat (/chat)
+##### Get
+```diff
+ / #Get All message Info - _id(Course id) , courseCode , chatList [_id,userId,message,date]
+```
+##### Get
+```diff
+ /:courseCode #Get message by course code - _id(Course id) , courseCode , chatList [_id,userId,message,date]
+```
+##### Post
+```diff
+ /message:courseCode #send a message - userId,message
+```
+
+
+
 > Library (/library)
 ###### 📚 bookid **( ex 5f962f6f258b8e0ee8b1c5a4 [_id])**
 ##### Get
